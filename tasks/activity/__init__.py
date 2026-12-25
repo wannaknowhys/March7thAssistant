@@ -1,0 +1,75 @@
+from module.logger import log
+from module.screen import screen
+from module.automation import auto
+from module.ocr import ocr
+from module.config import cfg
+from tasks.base.task_steps import run_steps
+from .checkInactivity import CheckInActivity
+from .doubleactivity import DoubleActivity
+from .journey_highlights_notification import send_journey_highlights_notification
+import time
+
+
+class ActivityManager:
+    def __init__(self, *, support=None):
+        self.giftofodyssey = CheckInActivity("巡星之礼", cfg.activity_dailycheckin_enable)
+        self.giftofradiance = CheckInActivity("巡光之礼", cfg.activity_dailycheckin_enable)
+        self.festivegifts = CheckInActivity("庆典祝礼", cfg.activity_dailycheckin_enable)
+        
+        self.gardenofplenty = DoubleActivity("花藏繁生", cfg.activity_gardenofplenty_enable, cfg.activity_gardenofplenty_instance_type, cfg.instance_names, support=support)
+        self.realmofthestrange = DoubleActivity("异器盈界", cfg.activity_realmofthestrange_enable, "侵蚀隧洞", cfg.instance_names, support=support)
+        self.realmofthestrange3 = DoubleActivity("异器盈界300%", cfg.activity_realmofthestrange_enable, "侵蚀隧洞", cfg.instance_names, support=support)
+        self.planarfissure = DoubleActivity("位面分裂", cfg.activity_planarfissure_enable, "饰品提取", cfg.instance_names, support=support)
+        self.planarfissure3 = DoubleActivity("位面分裂300%", cfg.activity_planarfissure_enable, "饰品提取", cfg.instance_names, support=support)
+
+        self.activity_functions = {
+            "巡星之礼": self.giftofodyssey.start,
+            "巡光之礼": self.giftofradiance.start,
+            "庆典祝礼": self.festivegifts.start,
+            "花藏繁生": self.gardenofplenty.start,
+            "异器盈界": self.realmofthestrange.start,
+            "异器盈界300%": self.realmofthestrange3.start,
+            "位面分裂": self.planarfissure.start,
+            "位面分裂300%": self.planarfissure3.start,
+        }
+
+    def check_and_run_activities(self):
+        log.hr("开始检测活动", 0)
+
+        activity_names = self._get_activity_names()
+
+        if not activity_names:
+            log.info("未检测到任何活动")
+            self._finish()
+            return True
+
+        result = run_steps((name, action) for activity_name in activity_names
+                           for name, action in self.activity_functions.items() if name in activity_name)
+        self._finish()
+        return result
+
+    def _get_activity_names(self):
+        screen.change_to('activity')
+        # 部分活动在选中情况下 OCR 识别困难
+        if auto.click_element("锋芒斩露", "text", None, crop=(53.0 / 1920, 109.0 / 1080, 190.0 / 1920, 846.0 / 1080), include=True):
+            time.sleep(2)
+        screenshot, _, _ = auto.take_screenshot(crop=(53.0 / 1920, 109.0 / 1080, 190.0 / 1920, 846.0 / 1080))
+        result = ocr.recognize_multi_lines(screenshot)
+        if not result:
+            return []
+
+        return [box[1][0] for box in result if len(box[1][0]) >= 4]
+
+    def _finish(self):
+        log.hr("完成", 2)
+
+
+def start(*, support=None):
+    if not cfg.activity_enable:
+        log.info("活动未开启")
+        return
+
+    if cfg.activity_journey_highlights_notification_enable:
+        send_journey_highlights_notification()
+    
+    return ActivityManager(support=support).check_and_run_activities()

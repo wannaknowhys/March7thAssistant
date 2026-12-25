@@ -1,0 +1,23 @@
+{
+ "center": [
+  1393,
+  755
+ ],
+ "std": 73.7,
+ "pool_score": 0.185,
+ "pool_second": 0.178,
+ "bench_matches": [
+  {
+   "name": "黄泉",
+   "score": 0.574
+  },
+  {
+   "name": "千冶·刃",
+   "score": 0.567
+  },
+  {
+   "name": "灵砂",
+   "score": 0.533
+  }
+ ]
+}

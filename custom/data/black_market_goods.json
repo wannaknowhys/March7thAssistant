@@ -1,0 +1,337 @@
+{
+  "goods": [
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "进阶装备（治疗/能量）：初始能量20，生命增幅15%；我方小队行动时回复等同于装备者12%生命上限的生命值，装备者施放终结技后恢复10点能量。（唯一装备）",
+      "name": "绝对热量",
+      "price": 12,
+      "samples": 1,
+      "section": "rotating",
+      "template": "77677a61c6e7_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "获得8点经验，提高人口等级。",
+      "name": "8经验",
+      "price": 4,
+      "samples": 1,
+      "section": "rotating",
+      "template": "b71185b0fe2d_0.png"
+    },
+    {
+      "buy_policy": "buy",
+      "currency": "hp",
+      "effect": "获得6金币。招牌商品可重复购买，血量不足/临死前游戏拒绝购买。",
+      "name": "6金币",
+      "price": 10,
+      "samples": 1,
+      "section": "signature",
+      "template": "442ac7ec7e6c_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "获得2个徽章。（用户2026-12-15定性：是俩徽章；当前刷猫策略不买。将来做别的任务、极度需求徽章时再考虑，但也不一定买。）",
+      "first_seen": "2026-12-15 13:50 3-7 黑市轮换 3 格第 3 格（截图 grid_now_1350.png，中间方块模板同图裁剪）；30金、角标2，用户定性为获得2个徽章，当前策略不买。",
+      "name": "梦幻体验",
+      "observed_badge": 2,
+      "price": 30,
+      "samples": 1,
+      "section": "rotating",
+      "template": "d6f2e94ed360_0.png"
+    },
+    {
+      "buy_policy": "buy",
+      "currency": "gold",
+      "effect": "获得10点小队生命值。（用户2026-12-15定性：两种情况都买——刷钱：5金币买10血、招牌10血卖6金币，净+1金币/轮；困难模式要死了买一点抢救。）",
+      "first_seen": "2026-12-15 14:28 3-7 黑市免费刷新后轮换第1格（截图 s155_after_refresh.png，中间方块模板同图裁剪）；5金，用户定性两种情况都买（刷钱套利+困难模式抢救）。",
+      "name": "10小队生命值",
+      "price": 5,
+      "samples": 1,
+      "section": "rotating",
+      "template": "150e1637c9dc_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "装备。（用户2026-12-15定性：俩装备不买；当前刷猫策略 never。）",
+      "first_seen": "2026-12-15 14:28 3-7 黑市免费刷新后轮换第2格（截图 s155_after_refresh.png）；9金、角标3，用户定性为装备、当前策略不买（§156）。",
+      "name": "员工投影仪",
+      "observed_badge": 3,
+      "price": 9,
+      "samples": 1,
+      "section": "rotating",
+      "template": "0dd03bf67c6b_0.png"
+    },
+    {
+      "buy_policy": {
+        "buy_if": "pistol_needed"
+      },
+      "currency": "gold",
+      "effect": "装备；§428 红钻+和平手枪=幻月游戏星徽，保留3把，钻有库存且手枪<3时买。",
+      "first_seen": "2026-12-15 14:28 3-7 黑市免费刷新后轮换第3格（截图 s155_after_refresh.png）；6金，用户定性为装备、当前策略不买（§156）。",
+      "name": "和平手枪",
+      "price": 6,
+      "samples": 1,
+      "section": "rotating",
+      "template": "c44201246bd4_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "效果未定性。（用户2026-12-15定性：都不买；当前刷猫策略 never。）",
+      "first_seen": "2026-12-15 14:38 3-7 黑市免费刷新后轮换第1格（截图 fallback_black_market_unknown_good_20261215-143817.png，中间方块模板 loop 入库）；30金、角标3，效果未定性，用户定性都不买（§157）。",
+      "name": "武器宗师",
+      "observed_badge": 3,
+      "price": 30,
+      "samples": 1,
+      "section": "rotating",
+      "template": "457db79091ad_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "效果未定性。（用户2026-12-15定性：都不买；当前刷猫策略 never。）",
+      "first_seen": "2026-12-15 14:38 3-7 黑市免费刷新后轮换第2格（截图 fallback_black_market_unknown_good_20261215-143817.png，中间方块模板 loop 入库）；画面价4金（入库时 OCR 漏读价格记 null），图标角标4语义未定性，效果未定性，用户定性都不买（§157）。",
+      "name": "4次免费刷新",
+      "observed_badge": 4,
+      "price": 4,
+      "samples": 1,
+      "section": "rotating",
+      "template": "48159afb888f_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "效果未定性。（用户2026-12-15定性：都不买；当前刷猫策略 never。）",
+      "first_seen": "2026-12-15 14:38 3-7 黑市免费刷新后轮换第3格（截图 fallback_black_market_unknown_good_20261215-143817.png，中间方块模板 loop 入库）；画面价12金（入库时金币图标被 OCR 误读成9、记成912，§157 改回12），效果未定性，用户定性都不买（§157）。",
+      "name": "很硬的甲",
+      "price": 12,
+      "samples": 1,
+      "section": "rotating",
+      "template": "9afbb7681f4a_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "装备。（用户2026-12-15定性：另外俩装备不买；当前刷猫策略 never。）",
+      "first_seen": "2026-12-15 14:42 3-7 黑市免费刷新后轮换第1格（截图 fallback_black_market_unknown_good_20261215-144215.png，中间方块模板 loop 入库）；画面价9金、角标3（入库时 OCR 漏读价格记 null，§158 改回9），用户定性为装备、不买。",
+      "name": "完美投影仪",
+      "observed_badge": 3,
+      "price": 9,
+      "samples": 1,
+      "section": "rotating",
+      "template": "494239fb8dfb_0.png"
+    },
+    {
+      "buy_policy": "buy",
+      "currency": "gold",
+      "effect": "获得随机5费角色（推断，live 待验）。（用户2026-12-15定性：5金可买，最糟糕情况无非平价卖掉——开出千星成员留用，开出非成员备战席自动卖回5金。）",
+      "first_seen": "2026-12-15 14:42 3-7 黑市免费刷新后轮换第2格（截图 fallback_black_market_unknown_good_20261215-144215.png，中间方块模板 loop 入库）；5金，用户定性可买、最糟平价卖掉（§158）。",
+      "name": "5费聘用书",
+      "price": 5,
+      "samples": 1,
+      "section": "rotating",
+      "template": "22e1927bbfc6_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "装备。（用户2026-12-15定性：另外俩装备不买；当前刷猫策略 never。）",
+      "first_seen": "2026-12-15 14:42 3-7 黑市免费刷新后轮换第3格（截图 fallback_black_market_unknown_good_20261215-144215.png，中间方块模板 loop 入库）；画面价6金（入库时 OCR 漏读价格记 null，§158 改回6），用户定性为装备、不买。",
+      "name": "折叠小刀",
+      "price": 6,
+      "samples": 1,
+      "section": "rotating",
+      "template": "903a70180081_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "装备，用户2026-12-15定性不买",
+      "name": "光能电池",
+      "price": 6,
+      "samples": 1,
+      "section": "rotating",
+      "template": "91df699aa2bf_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "阿哈专用装备，用户2026-12-15定性不买",
+      "name": "以太钻头",
+      "price": 6,
+      "samples": 1,
+      "section": "rotating",
+      "template": "310989f3b5a0_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "装备，用户2026-12-15定性不买",
+      "name": "轮滑鞋",
+      "price": 6,
+      "samples": 1,
+      "section": "rotating",
+      "template": "1c2c754d9576_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "效果未定性。（用户2026-12-15定性：全不买；当前刷猫策略 never。）",
+      "first_seen": "2026-12-15 14:49 3-7 黑市免费刷新后轮换第1格（截图 fallback_black_market_layout_uncertain_20261215-145000.png，中间方块模板 loop 入库）；画面价20金，用户定性全不买（§161）。",
+      "name": "20次免费刷新",
+      "price": 20,
+      "samples": 1,
+      "section": "rotating",
+      "template": "730f79a237a2_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "效果未定性。（用户2026-12-15定性：全不买；当前刷猫策略 never。）",
+      "first_seen": "2026-12-15 14:49 3-7 黑市免费刷新后轮换第2格（同上截图，模板 loop 入库）；画面价6金（入库时 OCR 漏读价格记 null，§161 改回6），用户定性全不买。",
+      "name": "幸运星",
+      "price": 6,
+      "samples": 1,
+      "section": "rotating",
+      "template": "c8a76b978f31_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "效果未定性。（用户2026-12-15定性：全不买；当前刷猫策略 never。）",
+      "first_seen": "2026-12-15 14:49 3-7 黑市免费刷新后轮换第3格（同上截图，模板 loop 入库）；画面价6金（入库时 OCR 漏读价格记 null，§161 改回6），用户定性全不买。",
+      "name": "生命之花",
+      "price": 6,
+      "samples": 1,
+      "section": "rotating",
+      "template": "7509b2a0b1e7_0.png"
+    },
+    {
+      "buy_policy": {
+        "buy_if": "furnace_needed"
+      },
+      "currency": "gold",
+      "effect": "获得冶金炉（推断，未点详情核实；§399 phantom刷幻月条件买：无炉+有非需要星徽可刷+幻月need9缺口才买，其余时候不买。2026-12-15刷猫策略never口径保留在first_seen）。",
+      "first_seen": "2026-12-15 15:30 3-7 黑市免费刷新后轮换第1格（截图 fallback_black_market_unknown_good_20261215-153029.png，中间方块模板 loop 入库）；画面价5金、角标20（入库时 OCR 漏读价格记 null，§164 改回5），效果未定性，用户定性不买。",
+      "name": "1大箱冶金炉",
+      "observed_badge": 20,
+      "price": 5,
+      "samples": 1,
+      "section": "rotating",
+      "template": "ea3bde3efb74_0.png"
+    },
+    {
+      "buy_policy": "buy",
+      "currency": "gold",
+      "effect": "获得随机4费角色（推断，live 待验）。（用户2026-12-15定性：可以买，买了开了卖了不亏——开出千星成员留用，开出非成员/三星多余副本备战席卖回4金。）",
+      "first_seen": "2026-12-15 15:40 3-7 黑市免费刷新后轮换第1格（截图 fallback_black_market_unknown_good_20261215-154031.png，中间方块模板 loop 入库）；画面价4金（入库时 OCR 漏读价格记 null，§165 改回4），用户定性可以买、买了开了卖了不亏。",
+      "name": "4费聘用书",
+      "policy_note": "§384用户2026-12-20 03:40原话：「黑市4费可买（卖了不亏）」；buy口径不变。",
+      "price": 4,
+      "samples": 1,
+      "section": "rotating",
+      "template": "48998e02b5eb_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": null,
+      "effect": "装备（图鉴 advanced 精确命中）。用户 2026-12-15 定：装备入库不买，buy_policy=never（§177 类别政策）。",
+      "first_seen": "§177 装备图鉴精确命中自动入库",
+      "name": "随便骰子",
+      "price": 12,
+      "samples": 1,
+      "section": "rotating",
+      "template": "36399645ad29_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "效果未定性。（用户2026-12-16定性：不买，入库；当前刷猫策略 never。）",
+      "first_seen": "2026-12-16 02:03 3-6 黑市轮换 2 格第 2 格（截图 fallback_black_market_unknown_good_20261216-020355.png，中间方块模板 loop 入库）；15金，效果未定性，用户定性不买入库（§188）。",
+      "name": "好运令牌",
+      "price": 15,
+      "samples": 1,
+      "section": "rotating",
+      "template": "2088df5fe761_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "效果未定性（图标角标4，推断+4经验，未点详情核实）。（用户2026-12-16定性：不买；当前刷猫策略 never。库内「8经验」4金 never 为另一件。）",
+      "first_seen": "2026-12-16 14:59 3-4 黑市招牌格（截图 fallback_black_market_unknown_good_20261216-145932.png，中间方块模板 loop 入库）；3金、角标4，效果未定性，用户定性不买（§200）。招牌格本次非平时的6金币，原因未记录。",
+      "name": "经验",
+      "observed_badge": 4,
+      "price": 3,
+      "samples": 1,
+      "section": "signature",
+      "template": "309a86950a1e_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": null,
+      "effect": "装备（图鉴 advanced 精确命中）。用户 2026-12-15 定：装备入库不买，buy_policy=never（§177 类别政策）。",
+      "first_seen": "§177 装备图鉴精确命中自动入库",
+      "name": "未唱名面具",
+      "price": 12,
+      "samples": 1,
+      "section": "rotating",
+      "template": "90615653d26d_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": null,
+      "effect": "装备（图鉴 advanced 精确命中）。用户 2026-12-15 定：装备入库不买，buy_policy=never（§177 类别政策）。",
+      "first_seen": "§177 装备图鉴精确命中自动入库",
+      "name": "高周波电锯",
+      "price": 12,
+      "samples": 1,
+      "section": "rotating",
+      "template": "a8ec0768857e_0.png"
+    },
+    {
+      "buy_policy": {
+        "buy_if": "emblem_needed"
+      },
+      "currency": "gold",
+      "effect": "打开星徽秘典四选一选1枚星徽（推断，未点详情核实；选卡走§249需求口径千星商会优先、幻月二选）。",
+      "name": "星徽秘典",
+      "policy_note": "§349用户2026-12-19定：这次不买恢复（skip_once，关店消费），未来只在需要星徽时才买（主/交叉羁绊gap>0+有非成员可佩戴候选+背包无需求星徽，emblem_demand纯判定）。",
+      "price": 15,
+      "samples": 1,
+      "section": "signature",
+      "template": "e663de51dd0b_0.png"
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "免费刷新（图标角标2，推断获得2次免费刷新，未点详情核实）。（用户2026-12-20 03:40定性：招牌免费刷新3金不买。）",
+      "first_seen": "2026-12-20 03:36 3-5 黑市招牌格（截图 temp384/shot384.jpg）；3金、角标2，用户原话「刷新不买」。",
+      "name": "免费刷新",
+      "observed_badge": 2,
+      "policy_note": "§385用户2026-12-20 03:51原话：「入库？这俩都不买」；never口径不变（§384已登记）。",
+      "price": 3,
+      "samples": 1,
+      "section": "signature",
+      "template": null
+    },
+    {
+      "buy_policy": "never",
+      "currency": "gold",
+      "effect": "特权赋予卡（角标1，推断赋予特权装备/资格，未点详情核实）。（用户2026-12-20 03:51定性：这俩都不买。）",
+      "first_seen": "2026-12-20 03:50 3-5 黑市轮换格（截图 pause_black_market_unknown_good_20261220-035013.png，loop candidate自动入库模板31408425b700_0.png）；15金、角标1，用户原话「入库？这俩都不买」。",
+      "name": "特权赋予卡",
+      "observed_badge": 1,
+      "policy_note": "§385用户2026-12-20 03:51原话：「入库？这俩都不买」；never。",
+      "price": 15,
+      "samples": 1,
+      "section": "rotating",
+      "template": "31408425b700_0.png"
+    }
+  ],
+  "principle": "血量还很多时卖血换钱；血量少时拿钱买血。商品库一点点扩充（§153）：每件商品 buy_policy 由用户定——buy=买、never=当前策略不买、pending=已入库待用户定买不买（在场暂停、不买、不刷新刷走）。当前：6金币 buy（招牌10血卖6金，买到游戏拒绝）；10小队生命值 buy（§155：5金买10血，刷钱净+1金/轮与困难模式抢救两种都买）；绝对热量、8经验 never（§144）；梦幻体验 never（§154：30金得2个徽章，当前刷猫策略不买；将来别的任务极度需求徽章时再考虑、也不一定）；员工投影仪（9金角标3）、和平手枪（6金）never（§156：用户定性俩装备不买）。武器宗师（30金角标3）、4次免费刷新（4金）、很硬的甲（12金）never（§157：用户定性都不买，入库再刷；效果未定性）。§143全买为实验验证购买链。完美投影仪（9金角标3）、折叠小刀（6金）never（§158：用户定性俩装备不买）；5费聘用书（5金）buy（§158：用户定性可买，最糟平价卖掉；开出成员留用、非成员备战自动卖）。特权赋予卡（15金轮换）、免费刷新（3金招牌）never（§385：用户定性这俩都不买；特权赋予卡效果未点详情核实）。",
+  "version": 1
+}

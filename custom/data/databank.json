@@ -1,0 +1,41 @@
+{
+  "season": "入画奇航",
+  "game_version": "4.7",
+  "captured": "2026-11-20",
+  "source": "游戏内数据银行页截图（freeuse）",
+  "overall": "50%",
+  "catalogs": [
+    {
+      "name": "羁绊图鉴",
+      "count": null,
+      "note": "hub 页未显示计数；内容已全抄至 bonds.json"
+    },
+    {
+      "name": "装备图鉴",
+      "count": "81/154"
+    },
+    {
+      "name": "投资环境图鉴",
+      "count": "34/72",
+      "note": "奖励已全领取"
+    },
+    {
+      "name": "角色图鉴",
+      "count": "48/61",
+      "note": "图鉴内页眉显示 48/60，hub 显示 48/61（差 1，疑含丹恒·腾荒）；60 名角色已全抄至 characters.json"
+    },
+    {
+      "name": "投资策略图鉴",
+      "count": "102/298"
+    },
+    {
+      "name": "主角光环图鉴",
+      "count": "34/82"
+    },
+    {
+      "name": "奇遇图鉴",
+      "count": null,
+      "note": "hub 页右侧未完全入镜，计数未抄到"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+ "note": "§243/§244/§256 银狼控制台选项库：只记录名字+效果原文+首遇+outcome，不记录偏序。preferred=破解芯片既有登记；扑满病毒、炫酷墨镜均为用户一次性选、不记偏序，undecided_pairs保留未来同集仍暂停。；§292偏序病毒防火墙>破解芯片（强一些非特别好）；§307偏序炫酷墨镜>破解芯片（2026-12-18用户：墨镜大于破解吧）；§310偏序炫酷墨镜>病毒防火墙（2026-12-18用户记录偏序墨镜大于防火墙，1-5 LV.2同集）；§378偏序数据拷贝仪>破解芯片（2026-12-20用户记录这个优先）；§388偏序炫酷墨镜>病毒防火墙复述（2026-12-20用户：墨镜更高，1-6 LV.1同集已按偏序自动选墨镜）；§421偏序数据拷贝仪>炫酷墨镜（2026-12-21用户：拷贝大于墨镜吧，按照这个顺序，1-7 LV.1同集）；§456偏序炫酷墨镜>病毒防火墙复述（2026-12-21用户：墨镜更高，写偏序然后继续，1-6 LV.1同集）；§460幻月游戏卡带首遇入库known7，用户本局已有3费以下幻月一次性选左炫酷墨镜LV.2，不记偏序",
+ "options": {
+  "扑满病毒": {
+   "effect": "敌人有概率变成扑满。",
+   "first_seen_stage": "3-1",
+   "levels": [],
+   "occurrences": 1,
+   "outcome": "bag_item_other_drag_to_silver_wolf",
+   "outcome_detail": "2026-12-18 3-1用户一次性选（未记偏序）：选后进背包kind=other（spare 1766,579点读，template_saved=true），拖给front3银狼佩戴，背包11->10、病毒1->0、returned_specials=[]；确认更换时现穿破解芯片LV.1图标已消失（score0.477 chip_level_cleared），旧芯片未回背包（背包清单无芯片）；记账virus_level=1、special_kind=virus、chip_level=0",
+   "perception": "§244 board_effect_cards占位第2项时名字区read_local局部重读补名exact，gate options=[破解芯片LV.2,扑满病毒]",
+   "screenshot": "fallback_special_shop_first_seen_20261218-021514.png"
+  },
+  "数据拷贝仪": {
+   "effect": "帮助你获得更多「银狼LV.999」。",
+   "first_seen_stage": "1-9",
+   "levels": [
+    1,
+    2
+   ],
+   "occurrences": null,
+   "effect_seen": "LV.2卡面原文（2026-12-20 2-4）",
+   "last_seen_stage": "2-4",
+   "screenshot": "pause_special_shop_first_seen_20261220-021234.png",
+   "user_rating_vs_chip": "preferred_over_chip",
+   "rating_note": "2026-12-20用户：入库然后选数据拷贝、记录这个优先；记偏序数据拷贝仪>破解芯片（§378），覆盖2026-12-17已知不优先旧口径；§421 2026-12-21用户：拷贝大于墨镜吧，按照这个顺序，记偏序数据拷贝仪>炫酷墨镜",
+   "user_rating_vs_sunglasses": "stronger_than_sunglasses"
+  },
+  "炫酷墨镜": {
+   "effect": "提高隐藏分挡位，获得额外强化。",
+   "effect_seen": "LV.1卡面原文（2026-12-18 1-9）",
+   "first_seen_stage": "1-9",
+   "last_seen_stage": "1-6",
+   "levels": [
+    1,
+    2
+   ],
+   "occurrences": null,
+   "outcome": "bag_item_drag_to_silver_wolf_2026-12-18_1-9_one_off",
+   "outcome_detail": "2026-12-18 1-9用户称与病毒防火墙LV.1差不多、本次一次性选炫酷墨镜LV.1（未记偏序）：13:21:54 chosen=炫酷墨镜 consumed=true；13:22:05拖给front1银狼LV.999佩戴成功，背包5->4、returned_specials=[]、sunglasses_level_recorded=2。残余：卡面LV.1但背包模板识别为炫酷墨镜LV.2，未点读详情核级，等级记账2可能串级，待样本定性；佩戴本身以背包消失+equip ok为证。随后推进买真珠、finish_preparation 1-9，13:22:59停主角光环新选项富翁的梦泡/虚弱猎手首遇暂停。 §388 2026-12-20 1-6墨镜LV.1 vs 防火墙LV.1按偏序自动选墨镜，点读验名拖给front3银狼背包3->2截图已戴上；verified_name后段件数证据恒空致contract_fail暂停，修验名贯穿+unknown计数。",
+   "screenshot": "fallback_special_shop_first_seen_20261218-131713.png",
+   "user_rating_vs_chip": "stronger_than_chip",
+   "rating_note": "2026-12-18用户：墨镜大于破解吧；记偏序炫酷墨镜>破解芯片（覆盖2026-12-16一次性选破解芯片的旧preferred同集口径，preferred字段保留管其他组合）；§310用户记录偏序墨镜大于防火墙；§388 2026-12-20用户复述：墨镜更高（1-6 LV.1同集）；§456 2026-12-21用户复述：墨镜更高（1-6 LV.1同集）",
+   "user_rating_vs_firewall": "stronger_than_firewall"
+  },
+  "病毒防火墙": {
+   "effect": "使敌人陷入【脆弱】，受到伤害提高。",
+   "effect_seen": "LV.1卡面原文（2026-12-18 1-9）",
+   "first_seen_stage": "1-9",
+   "levels": [
+    1,
+    2
+   ],
+   "occurrences": 2,
+   "outcome": "not_chosen_2026-12-18_1-8_perception_placeholder_native_chose_chip",
+   "screenshot": "fallback_special_shop_first_seen_20261218-131713.png",
+   "last_seen_stage": "1-6",
+   "effect_lv2": "使敌人陷入【超级脆弱】，受到伤害大幅提高。",
+   "effect_seen_lv2": "LV.2卡面原文（2026-12-18 1-8）",
+   "screenshot_lv2": "pause_special_shop_first_seen_20261218-172315.png",
+   "perception_lv2": "§292 1-8两卡名字均落占位第1项/第2项（截图实看左破解芯片LV.2右病毒防火墙LV.2），局部重读未补名，待resume复核",
+   "user_rating_vs_chip": "stronger_than_chip_not_significantly_good",
+   "rating_note": "2026-12-18用户：病毒防火墙算比破解强一些，但没到特别好；记偏序病毒>破解，非特别好档",
+   "outcome_detail": "§292用户选病毒防火墙LV.2并记偏序病毒>破解强一些非特别好；两卡感知占位、暂停后旧options重判resumed_once放行原生，实际选破解芯片LV.2佩戴银狼（截图图标粉色芯片、背包无防火墙），override未消费。修感知texts扩区+暂停后新鲜帧重提取+占位永不proceed_once"
+  },
+  "破解芯片": {
+   "effect": "使后续随机节点【弱化】，降低敌人属性。",
+   "effect_seen": "LV.2卡面原文（2026-12-18 3-1）",
+   "first_seen_stage": null,
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "occurrences": null,
+   "screenshot": "fallback_special_shop_first_seen_20261218-021514.png"
+  },
+  "星核猎手卡带": {
+   "effect": "穿戴「剧本装备」提供额外属性强化。",
+   "first_seen_stage": "2-6",
+   "levels": [],
+   "occurrences": 1,
+   "screenshot": "pause_special_shop_first_seen_20261221-132342.png",
+   "outcome": "not_chosen_2026-12-21_user_chose_copier_one_off"
+  },
+  "幻月游戏卡带": {
+   "effect": "帮助你获得3费以下「幻月游戏」角色。",
+   "first_seen_stage": "3-4",
+   "levels": [],
+   "occurrences": 1,
+   "screenshot": "pause_special_shop_first_seen_20261221-214441.png",
+   "outcome": "not_chosen_2026-12-21_user_chose_sunglasses_lv2_one_off",
+   "outcome_detail": "§460 2026-12-21 3-4首遇vs炫酷墨镜LV.2，用户：选择左边吧，本局我们已经有3费以下的了（幻月7/7缺口0）；一次性选左墨镜，不记评级/偏序，未来同集仍暂停"
+  }
+ },
+ "partial_order": [
+  [
+   "病毒防火墙",
+   "破解芯片"
+  ],
+  [
+   "炫酷墨镜",
+   "破解芯片"
+  ],
+  [
+   "炫酷墨镜",
+   "病毒防火墙"
+  ],
+  [
+   "数据拷贝仪",
+   "破解芯片"
+  ],
+  [
+   "数据拷贝仪",
+   "炫酷墨镜"
+  ]
+ ],
+ "undecided_pairs": [
+  [
+   "破解芯片",
+   "扑满病毒"
+  ]
+ ]
+}

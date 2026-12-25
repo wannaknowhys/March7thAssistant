@@ -1,0 +1,15 @@
+{
+ "note": "§425 2026-12-21用户：另一个鞋子是星核猎手装备，先记录图标，截图留模板，将来做那个任务需要。",
+ "items": [
+  {
+   "name": "反重力皮靴",
+   "set": "星核猎手装备",
+   "icon_template": "assets/star_hunter_shoe.png",
+   "badge_template": "assets/star_hunter_badge.png",
+   "badge_description": "右下白底粉色十字/齿轮角标，左下数字0；不是阿哈白色面具角标",
+   "first_seen_stage": "2-6",
+   "screenshot": "pause_special_shop_first_seen_20261221-132342.png",
+   "perception_note": "badge_ambiguous score=0.557（与阿哈面具模板白块相似），点读认名反重力皮靴 advanced；将来星核猎手任务以此角标/图标为种子"
+  }
+ ]
+}

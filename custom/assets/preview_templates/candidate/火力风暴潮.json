@@ -1,0 +1,12 @@
+{
+ "names": [
+  "轮滑鞋",
+  "折叠小刀"
+ ],
+ "expected_product": "火力风暴潮",
+ "stage": "1-2",
+ "score": 0.72,
+ "second": 0.361,
+ "via": "equip_template",
+ "ts": "2026-12-24 19:55:40"
+}

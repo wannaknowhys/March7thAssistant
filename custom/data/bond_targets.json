@@ -1,0 +1,128 @@
+{
+ "version": 1,
+ "note": "羁绊链路目标追踪注册表（低监督版干净模板，默认 enabled=false 不追踪）。need 为最高档含大师之路。",
+ "enabled": false,
+ "rank_target": 43,
+ "difficulty": "A6-1",
+ "current": null,
+ "queue": [
+  "治疗",
+  "反击",
+  "能量",
+  "小小巨人",
+  "欢愉",
+  "星核猎手",
+  "击破",
+  "群攻",
+  "仙舟舰队",
+  "持续伤害",
+  "奇兽花园",
+  "开拓银轨",
+  "追击"
+ ],
+ "targets": {
+  "守护": {
+   "need": 3,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "少女乐队": {
+   "need": 4,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "云上五骁": {
+   "need": 5,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "星间旅人": {
+   "need": 6,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "治疗": {
+   "need": 6,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "反击": {
+   "need": 4,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "能量": {
+   "need": 6,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "小小巨人": {
+   "need": 5,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "欢愉": {
+   "need": 6,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "星核猎手": {
+   "need": 7,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "击破": {
+   "need": 8,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "群攻": {
+   "need": 8,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "仙舟舰队": {
+   "need": 9,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "持续伤害": {
+   "need": 9,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "奇兽花园": {
+   "need": 10,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "开拓银轨": {
+   "need": 10,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  },
+  "追击": {
+   "need": 10,
+   "status": "pending",
+   "fail_count": 0,
+   "history": []
+  }
+ },
+ "completed": {}
+}

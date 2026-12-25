@@ -1,0 +1,246 @@
+{
+  "season": "入画奇航",
+  "game_version": "4.7",
+  "captured": "2026-11-20",
+  "source": "游戏内预期收益页 OCR（freeuse 抓取）；已完成项经截图对勾图标核实",
+  "progress": {
+    "done": 4,
+    "total": 45
+  },
+  "reward_note": "每项奖励含 20 晶矿类 + 3 + 20000 或 4（图标口径，未逐项记录）",
+  "tabs": {
+    "常规挑战": [
+      {
+        "title": "通关时，获得总金币达到400",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，阵容总价值达到100金币",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，角色总计穿戴12件进阶装备",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "累计为15名不同的角色选择过主角光环",
+        "status": "11/15",
+        "done": false
+      },
+      {
+        "title": "通关时，阵容中存在1名携带【主角光环】的5费角色",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "选取一个增加8敌人难度的主角光环",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "累计在【幕后茶歇】触发过12个不同的茶歇事件",
+        "status": "10/12",
+        "done": false
+      },
+      {
+        "title": "通关时，达到10级",
+        "status": "已完成",
+        "done": true
+      },
+      {
+        "title": "通关时，阵容中存在1名携带【主角光环】的3星角色",
+        "status": "已完成",
+        "done": true
+      },
+      {
+        "title": "通关时，激活任意【主角光环】羁绊",
+        "status": "已完成",
+        "done": true
+      },
+      {
+        "title": "累计遇到过10个不同的奇遇伙伴",
+        "status": "已完成",
+        "done": true
+      }
+    ],
+    "羁绊交织": [
+      {
+        "title": "将星神★阿哈升格至7费",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "累计获得20个不同的星神★阿哈【神迹】",
+        "status": "0/20",
+        "done": false
+      },
+      {
+        "title": "通关时，克拉拉进行过至少6次强化改装",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "一场对局中，白厄的【薪火】达到50点",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "累计在【翡翠】的黑市中购买10次商品",
+        "status": "0/10",
+        "done": false
+      },
+      {
+        "title": "通关时，【丹恒·饮月】和【丹恒·腾荒】共穿戴5件及以上装备",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "使用不死途任命1名3星的【巡海游侠】",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "单局累计消耗500开拓力并解锁【帕姆王】",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "领取幻月游戏·愿力的最高级奖励",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，角色总计穿戴10件【星核猎手】剧本装备",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，为【阿哈】穿戴4件专属【阿哈装备】",
+        "status": "进行中",
+        "done": false
+      }
+    ],
+    "大师之路": [
+      {
+        "title": "通关时，激活9仙舟舰队羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活10奇兽花园羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活10幻月游戏羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活10开拓银轨羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活7星核猎手羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活【6三星】千星商会",
+        "status": "0/6",
+        "done": false
+      },
+      {
+        "title": "通关时，激活10追击羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活9持续伤害羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活8群攻羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活8连击羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活8击破羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活8召唤羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活8欢愉羁绊",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，激活6能量羁绊",
+        "status": "进行中",
+        "done": false
+      }
+    ],
+    "巅峰对弈": [
+      {
+        "title": "通关时，阵容中存在1名3星5费角色",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "通关时，阵容中存在6名3星角色",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "成功吃到【奇兽花园】画饼王的饼：获得它说好要给你的99金币",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "获得并穿戴【管理员手？！】，它以极低概率出现在3星【银狼LV.999】的控制台选择中。",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "在投资大师及以上职级，达成1次15连胜",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "在投资大师及以上职级胜利通关时，拥有一名价值超过60的角色",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "在投资大师及以上职级胜利通关时，激活12个非独立羁绊。",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "在投资大师及以上职级，赢得一场敌人难度达到120的战斗",
+        "status": "进行中",
+        "done": false
+      },
+      {
+        "title": "在投资大师及以上职级胜利通关时，拥有主角光环的角色总星级达到8星",
+        "status": "进行中",
+        "done": false
+      }
+    ]
+  }
+}
